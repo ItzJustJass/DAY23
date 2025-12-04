@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="styles/styles.css">
+  
+  <title>Frontend Mentor | Base Apparel coming soon page</title>
+</head>
+<body>
+
+  <div class="soon">
+    <header class="soon__header header">
+      <a href="#" class="soon_logo"><img src="images/logo.svg" alt="logo" class="soon__logo-img"></a>
+    </header>
+
+    <main class="soon__main main">
+      <h1 class="soon__title">We're <br> <span>coming <br> soon</span></h1>
+      <p class="soon__desc">
+        Hello fellow shoppers! We're currently building our new fashion store. 
+  Add your email below to stay up-to-date with announcements and our launch deals.
+      </p>
+
+      <div class="soon__input">
+        <div class="soon__inp">
+          <input type="email" name="email" class="email" id="email" placeholder="Email Address">
+          
+          <div class="soon__others">
+            <img src="images/icon-error.svg" alt="error" class="soon__error-img">
+            <button class="soon__btn"><img src="images/icon-arrow.svg" alt="arrow" class="soon__btn-img"></button>
+          </div>
+        </div>
+        <p class="soon__error">Please provide a valid email</p>
+      </div>
+    </main>
+
+    <picture class="soon__pic pic">
+      <source srcset="images/hero-desktop.jpg" media="(min-width: 500px)">
+      <img src="images/hero-mobile.jpg" alt="soon" class="soon__img">
+    </picture>
+  </div>
+</body>
+</html>
